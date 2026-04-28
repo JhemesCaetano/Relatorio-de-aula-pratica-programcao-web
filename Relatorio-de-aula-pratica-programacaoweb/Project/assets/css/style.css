@@ -1,0 +1,29 @@
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    color: #fff;
+}
+
+.container-box {
+    max-width: 500px;
+    margin: 80px auto;
+    background: #ffffff;
+    color: #333;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.signo-img {
+    width: 120px;
+    margin: 20px 0;
+    transition: transform 0.3s;
+}
+
+.signo-img:hover {
+    transform: scale(1.1);
+}
